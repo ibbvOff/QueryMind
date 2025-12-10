@@ -1,0 +1,23 @@
+fastapi
+uvicorn
+python-dotenv
+
+PyPDF2
+pdf2image
+Pillow
+pytesseract
+
+# LangChain (automatic selection of compatible versions)
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-huggingface
+faiss-cpu
+sentence-transformers
+
+# New Gemini SDK (supports all 2.x models)
+google-generativeai==0.8.3
+
+streamlit
+requests
